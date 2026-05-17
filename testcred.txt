@@ -1,0 +1,19 @@
+App type:
+User App
+
+Webhook count:
+0
+
+App ID:
+FYRU11DQE6-100
+
+Show Options
+Secret ID:
+J5AERFV874
+
+Permissions:
+Profile Details,
+Transaction Info,
+Order Placement,
+Historical Data, 
+Quotes & Market data

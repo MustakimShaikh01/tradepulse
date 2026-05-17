@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #0f0f14;
+    color: #e2e8f0;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::-webkit-scrollbar        { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track  { background: #1a1a2e; }
+  ::-webkit-scrollbar-thumb  { background: #4f46e5; border-radius: 3px; }
+}
+
+@layer components {
+  .card {
+    @apply bg-white/5 border border-white/10 rounded-2xl p-4 backdrop-blur-sm;
+    transition: border-color 0.2s ease;
+  }
+  .card:hover { border-color: rgba(99,102,241,0.4); }
+
+  .btn-primary {
+    @apply bg-brand-600 hover:bg-brand-700 text-white font-medium px-4 py-2 rounded-lg transition-colors duration-200;
+  }
+
+  .btn-ghost {
+    @apply text-slate-400 hover:text-white hover:bg-white/10 px-3 py-2 rounded-lg transition-colors duration-200;
+  }
+
+  .badge-gain  { @apply text-success bg-green-500/10 text-xs font-medium px-2 py-0.5 rounded-full; }
+  .badge-loss  { @apply text-danger  bg-red-500/10   text-xs font-medium px-2 py-0.5 rounded-full; }
+  .badge-neutral { @apply text-slate-400 bg-slate-500/10 text-xs font-medium px-2 py-0.5 rounded-full; }
+}
